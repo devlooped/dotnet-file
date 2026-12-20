@@ -46,9 +46,9 @@
 	sha = 59861ddd1e330f3da410652b4c7fc6585726c0cf
 [file "src/Directory.Build.targets"]
 	url = https://github.com/devlooped/oss/blob/main/src/Directory.Build.targets
-	etag = cb1f7a3e5bf85e7307407b7b6d8b9869330e2191a2317ccf6218a552e5890b08
+	etag = c7731da0839ac95e0a2a9d1a9342de1130ebd8a98bff95e00cd471b39bfd19ab
 	weak
-	sha = 59861ddd1e330f3da410652b4c7fc6585726c0cf
+	sha = d9ce3696d798a663145d5106bc895c4d2564c562
 [file "src/kzu.snk"]
 	url = https://github.com/devlooped/oss/blob/main/src/kzu.snk
 	etag = b8d789b5b6bea017cdcc8badcea888ad78de3e34298efca922054e9fb0e7b6b9
@@ -120,8 +120,8 @@
 	skip
 [file ".github/workflows/dotnet-env.yml"]
 	url = https://github.com/devlooped/oss/blob/main/.github/workflows/dotnet-env.yml
-	sha = 7c1c6e615b5785e0ac9db33cb17343d6c1de16ff
-	etag = 68c1e28f475ff9d05f985bf53a51fce6e64b24a8b75bd8e47119ff57309281f1
+	sha = 026853f3c8cc5d18f60840046b0cc3ec75fe38ae
+	etag = b5a67cd52b53d04c48ce5301e0ff30ca218f8f6ce17698a6689c37e2f913bdf2
 	weak
 [file "readme.tmp.md"]
 	url = https://github.com/devlooped/oss/blob/main/readme.tmp.md
